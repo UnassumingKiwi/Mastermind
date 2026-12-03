@@ -1,4 +1,5 @@
 ﻿using Mastermind.UI;
+using Mastermind.UI.Models;
 
 namespace Mastermind.App
 {

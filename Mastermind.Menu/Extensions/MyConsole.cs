@@ -1,4 +1,6 @@
-﻿namespace Mastermind.UI.Extensions;
+﻿using Mastermind.UI.Models;
+
+namespace Mastermind.UI.Extensions;
 public static class MyConsole
 {
     public static void WriteLine(string text, Theme theme)

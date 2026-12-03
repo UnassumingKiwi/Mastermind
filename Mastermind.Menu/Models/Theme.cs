@@ -1,4 +1,4 @@
-﻿namespace Mastermind.UI;
+﻿namespace Mastermind.UI.Models;
 public struct Theme
 {
     public ConsoleColor ForegroundColor;

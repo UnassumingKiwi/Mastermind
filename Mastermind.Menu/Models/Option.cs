@@ -1,6 +1,6 @@
 ﻿using Mastermind.UI.Extensions;
 
-namespace Mastermind.UI;
+namespace Mastermind.UI.Models;
 public class Option
 {
     public string Description;
